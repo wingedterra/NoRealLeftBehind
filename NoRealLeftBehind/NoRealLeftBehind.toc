@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: No Real Left Behind
+## Notes: A dancing coin until you loot your Tarnished Undermine Real. Warns before you hit the cap. /nrlb for settings
+## Version: 1.4.0
+## IconTexture: 133799
+## AddonCompartmentFunc: NoRealLeftBehind_OnCompartmentClick
+## SavedVariablesPerCharacter: NoRealLeftBehindDB
+
+Data.lua
+Sounds.lua
+Core.lua
+Options.lua
+Planner.lua
